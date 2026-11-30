@@ -1,0 +1,4 @@
+- Comments: what you type right after a comment no longer becomes part of it, and Ctrl/Cmd+Z straight after making a comment takes it off again.
+- Writer mode: making a comment just highlights the words. The Comments panel stays closed, and you can write the note once you're out of writer mode.
+- Sprints can start later: pick "In 30 sec" up to "In 10 min" in the sprint box. The Sprint button counts down, then the sprint starts with a chime. Click it to start now or cancel.
+- Pasting: tidied how pasted text is cleaned up, so undo is less likely to take out only part of a paste.
