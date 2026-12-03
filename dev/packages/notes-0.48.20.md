@@ -1,0 +1,1 @@
+- Comment tags: start a comment with a # word, e.g. #fix or #funny. Each tag gets its own colour, and the Comments tab can show one tag at a time, in this chapter or the whole book. Click a tag's dot to change its colour. Settings › Comment tags lists them all, with Rename and Delete.
