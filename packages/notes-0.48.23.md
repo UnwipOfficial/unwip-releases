@@ -1,0 +1,2 @@
+- iPad with a keyboard: the bottom bar (words, Record, Dictate) sits just above iPadOS's floating bar, without the empty band between them.
+- Typing near the bottom of the page: the page keeps two lines of room under the line you're typing, on PC, Mac, iPad and iPhone. Typewriter mode is unchanged.
