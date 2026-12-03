@@ -1,0 +1,1 @@
+- Comment tags in dark mode: the highlight now takes the tag's colour. Before, it stayed yellow with only a coloured underline.
