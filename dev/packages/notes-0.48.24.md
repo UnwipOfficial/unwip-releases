@@ -1,0 +1,2 @@
+- Pasting: after a paste that brought its own font (Google Docs, Word, a web page), a bar offers "Use the book's font", keeping italics, bold, paragraphs and spacing as they came in. "Always" does it every time in that book, and Manuscript style can change that back. It works the same on iPhone, iPad, PC and Mac.
+- iPhone: Snapshots shows the list, then the version you picked across the whole screen, with "‹ Snapshots" to go back and its buttons at the bottom.
