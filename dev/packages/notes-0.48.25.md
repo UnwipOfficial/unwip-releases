@@ -1,0 +1,1 @@
+- Typing three full stops (...) turns them into an ellipsis (…), and Unwip no longer capitalises the word after an ellipsis. Backspace straight after gives you the three dots back. Turn it off in Settings › Autocorrect. (Two hyphens already become an em dash, in Settings › Writing.)
