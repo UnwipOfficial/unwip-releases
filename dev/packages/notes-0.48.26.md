@@ -1,0 +1,1 @@
+- Unwip now has a privacy policy, at unwip.app/privacy. It's linked from About Unwip in the app and from the website's footer.
