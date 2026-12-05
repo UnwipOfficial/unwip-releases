@@ -1,0 +1,4 @@
+- Drag the binder or the right-hand panel wider: on a PC, Mac or a computer's browser, drag the inside edge of either. Double-click the edge to put it back. Unwip remembers the size on that computer. iPhone and iPad stay as they are.
+- PC and Mac: Settings › Where your books live › Sync with external service lists the Nextcloud, ownCloud and Syncthing folders on your computer, or you pick the folder yourself. Your books move there the same way as with Dropbox (nothing is deleted), and Settings says which app keeps them in sync.
+- Unwip Dev: "Other ways to sync" is now called Your own server (WebDAV), for Nextcloud, ownCloud, Synology, rclone and others.
+- The web version on a computer now says "On this browser only" (it said "On this This browser only").
