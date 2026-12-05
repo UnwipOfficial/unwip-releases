@@ -1,0 +1,1 @@
+- Groundwork for syncing with your own server (Nextcloud or WebDAV). Nothing changes on screen yet, and Dropbox works exactly as before: its code is now locked by a check, so it can't change by accident while this is built.
