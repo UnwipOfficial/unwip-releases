@@ -1,0 +1,12 @@
+- Comment tags: "#wording" followed by Enter now becomes a tag straight away (it waited until you reopened the comments), and a tag on its own line colours the highlight in the page (it stayed yellow).
+- A comment can have more than one tag: #fix #wording make better. Click the × on a tag to take it off, or Manage tags in the comments pane to rename, recolour or delete tags.
+- Clicking commented words in the page opens the comments, and the comment moves to the middle of the pane and flashes, so you can see which one it is.
+- Deleting words that had a comment now says the comment went with them, and that Ctrl+Z (⌘Z on a Mac) brings both back.
+- Ctrl+K actions (a snapshot, the ledger and so on) keep your place in the chapter instead of jumping to the top.
+- Click Sprint while a sprint is running to see this round so far: words, time left, your pace and what you're on track for. Keep writing or end it from there.
+- Sprint history: tidier columns, with dates on one line and no squashed text.
+- LitRPG ledger: a "What counts as a ledger entry?" explainer under the results.
+- Drag the binder or the right-hand panel wider: on a PC, Mac or a computer's browser, drag the inside edge of either. Double-click the edge to put it back. Unwip remembers the size on that computer. iPhone and iPad stay as they are.
+- PC and Mac: Settings › Where your books live › Sync with external service lists the Nextcloud, ownCloud and Syncthing folders on your computer, or you pick the folder yourself. Your books move there the same way as with Dropbox (nothing is deleted), and Settings says which app keeps them in sync.
+- Your devices: Settings › Where your books live lists which service each of your devices syncs with. If one of them moves to another (your PC to Syncthing, say), the others say so when you open a book, so changes don't quietly stop reaching it. Writing always saves as usual.
+- The web version on a computer now says "On this browser only" (it said "On this This browser only").
