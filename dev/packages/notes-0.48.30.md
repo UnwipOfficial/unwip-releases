@@ -1,0 +1,8 @@
+- Comment tags: "#wording" followed by Enter now becomes a tag straight away (it waited until you reopened the comments), and a tag on its own line colours the highlight in the page (it stayed yellow).
+- A comment can have more than one tag: #fix #wording make better. Click the × on a tag to take it off, or Manage tags in the comments pane to rename, recolour or delete tags.
+- Clicking commented words in the page opens the comments, and the comment moves to the middle of the pane and flashes, so you can see which one it is.
+- Deleting words that had a comment now says the comment went with them, and that Ctrl+Z (⌘Z on a Mac) brings both back.
+- Ctrl+K actions (a snapshot, the ledger and so on) keep your place in the chapter instead of jumping to the top.
+- Click Sprint while a sprint is running to see this round so far: words, time left, your pace and what you're on track for. Keep writing or end it from there.
+- Sprint history: tidier columns, with dates on one line and no squashed text.
+- LitRPG ledger: a "What counts as a ledger entry?" explainer under the results.
