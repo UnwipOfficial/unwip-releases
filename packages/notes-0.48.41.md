@@ -11,7 +11,6 @@
 - If one book's file is damaged, your other books still show on the main screen, and the damaged book says so and opens Backups instead of saying it was deleted. A book file with an invisible mark at the start (some editors and sync tools add one) now opens normally.
 - If a chapter opens empty when it had words, Unwip tells you and points you to Snapshots and Backups.
 - Two books whose names differ only in capital letters now get separate folders, so Dropbox can't mix them up.
-- Licence keys can now be Founder keys, as well as beta tester and purchased keys.
 - Help has new topics on syncing with your own server, with Nextcloud, ownCloud or Syncthing on a PC or Mac, and on Your devices. The privacy policy now covers your own server.
 - Getting started on the web version now mentions Dropbox only, the setup screen calls Snapshots the clock button, and the "Used Unwip at the old address?" strip is gone.
-- Groundwork for launch, switched off: Unwip accounts, the free trial for the App Store version, and Dropbox and your own server inside the App Store app. Nothing changes in this version for anyone.
+- Behind-the-scenes infrastructure work.
