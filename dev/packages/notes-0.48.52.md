@@ -1,0 +1,24 @@
+# 0.48.52
+
+- Fixed: words typed in the moment a chapter was changing (clicking another chapter, or Done for now in the fog, and typing straight away) could be lost. They are now saved into the chapter they were typed in.
+- Fixed: closing Unwip, or leaving a book, in the middle of a save kept the words but could lose the word count and today's words. The corner could also stay on "Saving…" until the next key.
+- Find and replace across the book now finds brackets such as [ with Whole words only ticked.
+- Changing a comment tag's colour in Settings shows straight away.
+- Mac: Unwip looks for updates by itself, as it does on a PC.
+- Select a name and press Ctrl+Alt+N (Cmd+Option+N on a Mac), right-click it, or use Ctrl+K, to make a character sheet for it without leaving the chapter.
+- LitRPG ledger: skills and items show how often they're used and in how many chapters, anything never used is listed under To check, and each can have its own page.
+- LitRPG ledger: pick the book's lead character on a character sheet. [Messages] that name nobody belong to the lead, and [Paige: New Skill Acquired: Beans] gives a skill to someone else.
+- Fog of war works at Detail and Lore as well as Focus.
+- Maps: fog of war has a second kind, Land and water only, where nothing placed on the map shows under the fog. The brush can be round or square.
+- Screen video: a countdown of 3, 5 or 10 seconds before it starts, and after a pause if you tick that. Ctrl+Alt+R (Cmd+Option+R on a Mac) starts a screen video with your last settings, then pauses and resumes it.
+- Screen video: Unwip's own notices stay out of the video (warnings still show; untick it in the Record window if you want them in).
+- Magic system: each kind of magic can have a symbol, picked from a new Elements & magic section of 43 symbols (fire, water, lightning, mind, time and more). The same symbols are in coats of arms, sigils and insignia.
+- Sigils and coats of arms: Delete removes the selected symbol. Turn sliders settle on 0° near the middle, and a double-click puts them back to 0°.
+- Sigils, insignia and runes: the line weight shows as a number.
+- Lists of symbols open and close with an arrow, and the remove button is bigger.
+- Fixed: deleting a Build piece did nothing on a PC that had Build pieces in two places.
+- Fixed: Unwip could open on an empty Build page.
+- Import: "1 more document to look at" no longer shows when every document has been looked at.
+- New book: when two places have the same name (two Dropbox folders), each says which folder it is.
+- AltGr (the right-hand Alt on many keyboards) no longer sets off the comment, footnote or page size shortcuts while typing letters such as µ or }.
+- Help shows Mac keys (⌘ ⌥ ⇧) on a Mac.
